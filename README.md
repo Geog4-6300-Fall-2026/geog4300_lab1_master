@@ -6,19 +6,22 @@ IMPORTANT: Read through the `.md` version of your lab before submitting to make 
 
 The ratings (yes/yes, but/not yet/not at all) will be entered below:
 
-* Identify and apply appropriate data filtering and cleaning strategies to prepare datasets for analysis.
+* 4. Identify and apply appropriate data filtering and cleaning strategies to prepare datasets for analysis. (Task 2)
   * Instructor response:
     
-* Your responses should show your ability to correctly use data wrangling functions from the tidyverse such as `group_by`, `summarize`, `filter`, and `mutate`. (Tasks 2, 3, 5, and 6)
+* 5. Effectively interpret the code you create, explaining in plain language what each step does to the data. (Task 6)
   * Instructor response:
     
-* Your responses should demonstrate your ability to visualize tabular datasets using `ggplot` in a variety of formats. (Tasks 4 and 6)
+* 6. Identify and use appropriate external documentation — including package references, help files, and peer resources — to learn and apply unfamiliar functions or methods. (Task 7)
     * Instructor response:
     
-* Your responses should show that you can explain the code you create in plain English. (Task 7)
+* 7. Filter, aggregate, and transform datasets using grouping and summary operations to answer specific analytical questions. (Tasks 1 & 5)
     * Instructor response:
     
-* Your submitted markdown document should use the conventions of Rmarkdown to display your results effectively, such as using `kable` for tables or the `head` function to show only the first rows of a data frame.
+* 9. Reshape data between wide and long formats to meet the requirements of different analytical or visualization tasks. (Task 4)
+    * Instructor response:
+ 
+* 11. Create effective data visualizations across multiple chart types (line, scatter, histogram, Q-Q plot), applying appropriate aesthetic choices such as color, grouping, and labeling. (Task 3 & 5)
     * Instructor response:
 
 Challenge question:

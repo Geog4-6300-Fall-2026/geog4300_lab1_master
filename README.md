@@ -9,7 +9,7 @@ The ratings (yes/yes, but/not yet/not at all) will be entered below:
 4. Identify and apply appropriate data filtering and cleaning strategies to prepare datasets for analysis. (Task 2)
   * Instructor response:
     
-#5 Effectively interpret the code you create, explaining in plain language what each step does to the data. (Task 6)
+5 Effectively interpret the code you create, explaining in plain language what each step does to the data. (Task 6)
   * Instructor response:
     
 6. Identify and use appropriate external documentation — including package references, help files, and peer resources — to learn and apply unfamiliar functions or methods. (Task 7)

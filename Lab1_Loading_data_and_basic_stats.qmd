@@ -17,20 +17,23 @@ knitr::opts_chunk$set(echo = TRUE)
 
 **Your name:**
 
-**Overview and lab criteria:**
+**Overview and lab specifications:**
 
 This lab is intended to assess your ability to use R to load data and to generate basic descriptive statistics. For this lab to be marked complete, the following criteria must be met:
 
-4. Identify and apply appropriate data filtering and cleaning strategies to prepare datasets for analysis. (Task 2)
-5. Effectively interpret the code you create, explaining in plain language what each step does to the data. (Task 6)
-6. Identify and use appropriate external documentation — including package references, help files, and peer resources — to learn and apply unfamiliar functions or methods. (Task 7)
-7. Filter, aggregate, and transform datasets using grouping and summary operations to answer specific analytical questions. (Tasks 1 & 5)
-9. Reshape data between wide and long formats to meet the requirements of different analytical or visualization tasks. (Task 4)
-11. Create effective data visualizations across multiple chart types (line, scatter, histogram, Q-Q plot), applying appropriate aesthetic choices such as color, grouping, and labeling. (Task 3 & 5)
+For this lab to be marked complete, your submission must meet **all** of the following:
+
+1. **Renders cleanly.** Your document renders without errors and shows code, tables, and plots. Your code displays tables with `kable()` and `head()`.
+2. **County summaries.** Your code uses `group_by()` and `summarise()` to calculate the mean minimum temperature for each year by county, with state and region as grouping variables, and displays the result.
+3. **State filtering and line plot.** Your code filters the data to counties in the South region and calculates mean minimum temperature by year for each state. Your `ggplot` line plot shows the state means, with a separate color for each state.
+4. **Wide format.** Your code uses `pivot_wider()` to reshape the state table so that states are rows, years are columns, and values are mean minimum temperatures, and displays the whole table.
+5. **Heat and precipitation.** Your code calculates mean maximum temperature and mean precipitation for each state in 2015, with region as a subgroup, and creates a scatterplot colored by region.
+6. **Code explanation.** Your response to Task 6 explains in plain language what each function in your Task 5 code does to the dataset.
+7. **Documentation.** Your response to Task 7 explains what `across()` does in your own words, based on the documentation, and interprets the example code line by line.
 
 **Data:**
 
-You'll be using monthly weather data from the Daymet climate database (http://daymet.ornl.gov) for all counties in the United States over an 12-year period (2010-2021). These data are available on the GitHub repo for our course. The following variables are provided:
+You'll be using monthly weather data from the Daymet climate database (http://daymet.ornl.gov) for all counties in the United States over a 12-year period (2010-2021). These data are available on the GitHub repo for our course. The following variables are provided:
 
 * `cty_txt`: Code for joining to census data
 * `year`: Year of observation (with an initial "Y" to make it a character)
@@ -47,14 +50,12 @@ You'll be using monthly weather data from the Daymet climate database (http://da
 
 These labs are meant to be done collaboratively, but your final submission should demonstrate your own original thought (don't just copy your classmate's work or turn in identical assignments). Your answers to the lab questions should be typed in this Quarto template. You'll then render the document to a GitHub markdown document and upload it to your class GitHub repo.
 
-**Procedure:**
+# Lab procedure
 
-Load the tidyverse package and import the data:
+Import the data:
 
 ```{r}
 #| message: false
-
-library(tidyverse)
 
 daymet_data <- read_csv("data/daymet_monthly_median_2010-2021.csv")
 ```
@@ -99,7 +100,7 @@ There are a lot of observations here, 452,448 to be exact. To get a better grasp
 
 ## Task 4
 
-*If you wanted to look at these data as a table, you'd need to have it in wide format. Use the `pivot_wider()` function to create a wide-format version of the data frame you created in task 2. In this case, the rows should be states, the columns should be the years, and the data in those columns should be mean minimum temperatures. Then call the whole table using `kable()`.*
+*If you wanted to look at these data as a table, you'd need to have it in wide format. Use the `pivot_wider()` function to create a wide-format version of the data frame you created in task 3. In this case, the rows should be states, the columns should be the years, and the data in those columns should be mean minimum temperatures. Then call the whole table using `kable()`.*
 
 ```{r}
 #| label: task4
@@ -125,7 +126,7 @@ There are a lot of observations here, 452,448 to be exact. To get a better grasp
 
 ## Task 7
 
-*The `dplyr` package also includes `across` function. Use `?across` on the R command line to open the documentation for this function. In the space below, explain what it does in your own words. Then interpret the way the across function is used below, going line by line within the function.*
+*The `dplyr` package also includes `across` function. Use `?across` on the R command line to open the documentation for this function. In the space below, explain what it does in your own words. Then interpret the way the `across` function is used below.*
 
 ```{r}
 state_2015 <- daymet_data %>%

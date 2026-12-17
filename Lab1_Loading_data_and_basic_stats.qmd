@@ -27,7 +27,7 @@ For this lab to be marked complete, your submission must meet **all** of the fol
 2. **County summaries.** Your code uses `group_by()` and `summarise()` to calculate the mean minimum temperature for each year by county, with state and region as grouping variables, and displays the result.
 3. **State filtering and line plot.** Your code filters the data to counties in the South region and calculates mean minimum temperature by year for each state. Your `ggplot` line plot shows the state means, with a separate color for each state.
 4. **Wide format.** Your code uses `pivot_wider()` to reshape the state table so that states are rows, years are columns, and values are mean minimum temperatures, and displays the whole table.
-5. **Heat and precipitation.** Your code calculates mean maximum temperature and mean precipitation for each state in 2015, with region as a subgroup, and creates a scatterplot colored by region.
+5. **Calculates max temp and precipitation.** Your code calculates mean maximum temperature and mean precipitation for each state in 2015, with region as a subgroup, and creates a scatterplot colored by region.
 6. **Code explanation.** Your response to Task 6 explains in plain language what each function in your Task 5 code does to the dataset.
 7. **Documentation.** Your response to Task 7 explains what `across()` does in your own words, based on the documentation, and interprets the example code line by line.
 
